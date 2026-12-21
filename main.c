@@ -160,7 +160,7 @@ static int prop_flag(const char *key) {
     return atoi(v) ? 1 : 0;
 }
 
-/* This build's library (a RAM try or an update is another path: it has to go in again). */
+/* This build's library (an update is another path: it has to go in again). */
 static int has_lib(pid_t pid) { return pid > 0 && inject_maps_has(pid, g_lib) == 1; }
 /* Any build's: the UI carries the mod. */
 static int has_any_lib(pid_t pid) { return pid > 0 && inject_maps_has(pid, LIB_NAME) == 1; }
