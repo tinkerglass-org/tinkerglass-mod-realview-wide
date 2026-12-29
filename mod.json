@@ -33,9 +33,9 @@
   "build": {
     "preload": {
       "src": [
-        "rvw.c",
-        "camera.c",
-        "display.c"
+        "src/mod.c",
+        "src/camera.c",
+        "src/display.c"
       ],
       "cflags": [
         "-U_FORTIFY_SOURCE"
@@ -44,8 +44,8 @@
     "bins": {
       "realview_wide": {
         "src": [
-          "main.c",
-          "inject.c"
+          "src/main.c",
+          "src/inject.c"
         ]
       }
     }
